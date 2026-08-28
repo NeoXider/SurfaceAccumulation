@@ -1,0 +1,29 @@
+{
+  "name": "SurfaceTool.Installers",
+  "rootNamespace": "SurfaceTool.Installers",
+  "references": [
+    "SurfaceTool.SurfaceAccumulation.DTO",
+    "SurfaceTool.SurfaceAccumulation.Domain",
+    "SurfaceTool.SurfaceAccumulation.UseCases",
+    "SurfaceTool.SurfaceAccumulation.Infrastructure",
+    "SurfaceTool.SurfaceAccumulation.Presentation",
+    "SurfaceTool.GameSession.DTO",
+    "SurfaceTool.GameSession.Domain",
+    "SurfaceTool.GameSession.UseCases",
+    "SurfaceTool.GameSession.Infrastructure",
+    "SurfaceTool.GameSession.Presentation",
+    "MessagePipe",
+    "MessagePipe.VContainer",
+    "VContainer",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

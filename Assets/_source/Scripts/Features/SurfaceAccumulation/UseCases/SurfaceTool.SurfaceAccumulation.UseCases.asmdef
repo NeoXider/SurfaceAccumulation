@@ -1,0 +1,18 @@
+{
+  "name": "SurfaceTool.SurfaceAccumulation.UseCases",
+  "rootNamespace": "SurfaceTool.SurfaceAccumulation.UseCases",
+  "references": [
+    "SurfaceTool.SurfaceAccumulation.DTO",
+    "SurfaceTool.SurfaceAccumulation.Domain",
+    "MessagePipe"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

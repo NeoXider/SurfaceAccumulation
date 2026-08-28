@@ -1,0 +1,22 @@
+{
+  "name": "SurfaceTool.GameSession.Presentation",
+  "rootNamespace": "SurfaceTool.GameSession.Presentation",
+  "references": [
+    "SurfaceTool.GameSession.DTO",
+    "SurfaceTool.GameSession.Domain",
+    "SurfaceTool.SurfaceAccumulation.DTO",
+    "MessagePipe",
+    "R3.Unity",
+    "UniTask",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "SurfaceTool.GameSession.UseCases",
+  "rootNamespace": "SurfaceTool.GameSession.UseCases",
+  "references": [
+    "SurfaceTool.GameSession.DTO",
+    "SurfaceTool.GameSession.Domain",
+    "SurfaceTool.SurfaceAccumulation.DTO",
+    "MessagePipe",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

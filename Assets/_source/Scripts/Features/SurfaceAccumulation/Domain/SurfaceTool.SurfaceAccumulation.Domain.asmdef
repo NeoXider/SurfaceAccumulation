@@ -1,0 +1,16 @@
+{
+  "name": "SurfaceTool.SurfaceAccumulation.Domain",
+  "rootNamespace": "SurfaceTool.SurfaceAccumulation.Domain",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "R3.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

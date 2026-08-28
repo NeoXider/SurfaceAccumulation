@@ -1,0 +1,40 @@
+{
+  "name": "SurfaceTool.Tests.EditMode",
+  "rootNamespace": "SurfaceTool.Tests.EditMode",
+  "references": [
+    "SurfaceTool.SurfaceAccumulation.DTO",
+    "SurfaceTool.SurfaceAccumulation.Domain",
+    "SurfaceTool.SurfaceAccumulation.UseCases",
+    "SurfaceTool.SurfaceAccumulation.Infrastructure",
+    "SurfaceTool.SurfaceAccumulation.Presentation",
+    "SurfaceTool.GameSession.DTO",
+    "SurfaceTool.GameSession.Domain",
+    "SurfaceTool.GameSession.UseCases",
+    "SurfaceTool.GameSession.Infrastructure",
+    "SurfaceTool.GameSession.Presentation",
+    "SurfaceTool.Installers",
+    "MessagePipe",
+    "MessagePipe.VContainer",
+    "R3.Unity",
+    "UniTask",
+    "VContainer",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "R3.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

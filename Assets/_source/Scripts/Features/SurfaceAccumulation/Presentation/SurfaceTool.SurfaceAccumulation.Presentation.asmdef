@@ -1,0 +1,17 @@
+{
+  "name": "SurfaceTool.SurfaceAccumulation.Presentation",
+  "rootNamespace": "SurfaceTool.SurfaceAccumulation.Presentation",
+  "references": [
+    "SurfaceTool.SurfaceAccumulation.Domain",
+    "R3.Unity"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
